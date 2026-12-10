@@ -1,0 +1,12 @@
+# Reflections
+
+Là thử nghiệm một hướng tiếp cận AI tiêu tốn ít điện năng và tài nguyên phần cứng, viết bằng C thuần và có thể chạy trực tiếp trên Termux.
+
+Dù đang ở mức sơ khai, cơ chế phân rã dữ kiện và tính điểm liên kết cho thấy khả năng phản hồi khá linh hoạt, không bị rập khuôn theo kịch bản cứng. Hiện tại chương trình chưa thể so sánh với các mô hình AI lớn chủ yếu do thiếu hụt nguồn dữ kiện đầu vào. Tuy nhiên, giả thuyết của dự án là nếu được cung cấp lượng dữ liệu đủ lớn, kiến trúc này vẫn có thể đạt được độ linh hoạt và khả năng xử lý tự nhiên tiệm cận với AI hiện tại, nhưng minh bạch, dễ kiểm soát và tiết kiệm năng lượng hơn nhiều.
+
+### Kết quả thử nghiệm mới nhất
+![Kết quả chạy thử trên Termux](Screenshot_20261210_101315_Gallery.jpg)
+
+Mã nguồn hiện chỉ đang ở mức thử nghiệm để kiểm chứng ý tưởng (vẫn đang trong quá trình tinh chỉnh và sửa lỗi). Nếu bạn quan tâm đến hướng tiếp cận này hoặc muốn bàn sâu hơn về cách xử lý dữ liệu và tối ưu thuật toán, cứ mở Issue để cùng trao đổi.
+
+       Logicmoon22gmail.com
